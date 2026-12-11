@@ -134,6 +134,10 @@ Zapisujemy klucz linku, etykietę, URL, stronę źródłową, hash IP i User-Age
 
 ---
 
+## Inspiracja
+
+- **GS Click Counter** — **risingisland**, [repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-Click_Counter). Inspiracja funkcjonalna; implementacja dla Modo CMS została napisana od zera i nie kopiuje kodu oryginału.
+
 ## 10. Licencja
 
 MIT — szczegóły w pliku [LICENSE](LICENSE).

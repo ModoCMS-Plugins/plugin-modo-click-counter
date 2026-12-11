@@ -132,6 +132,10 @@ User-Agent. No raw IP is stored. Event retention is configurable in the admin.
 
 ---
 
+## Credits
+
+- **GS Click Counter** — **risingisland**, [repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-Click_Counter). Functional inspiration only; the Modo CMS implementation was written independently and does not copy the original code.
+
 ## 10. License
 
 MIT — see [LICENSE](LICENSE).

@@ -7,6 +7,7 @@
  * Author URI: https://ko-fi.com/multicolorplugins
  * Plugin URI: https://github.com/ModoCMS-Plugins/plugin-modo-click-counter
  * Text Domain: modo-click-counter
+ * Credits: GS Click Counter by risingisland (functional inspiration).
  *
  * @package ModoClickCounter
  */

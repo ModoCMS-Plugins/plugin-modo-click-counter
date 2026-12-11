@@ -10,10 +10,27 @@
   "license": "MIT",
   "description": "Śledzenie kliknięć w linki, przyciski i elementy z data-modo-click — lokalne statystyki, limity i eksport CSV.",
   "description_en": "Track clicks on links, buttons and elements with data-modo-click — local statistics, limits and CSV export.",
-  "languages": ["pl", "en"],
-  "tags": ["analytics", "clicks", "tracking", "statistics", "csv"],
+  "languages": [
+    "pl",
+    "en"
+  ],
+  "tags": [
+    "analytics",
+    "clicks",
+    "tracking",
+    "statistics",
+    "csv"
+  ],
   "requires": {
     "php": ">=8.0",
     "modo": ">=3.0"
-  }
+  },
+  "credits": [
+    {
+      "name": "GS Click Counter",
+      "author": "risingisland",
+      "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Click_Counter",
+      "note": "Functional inspiration only; independent implementation for Modo CMS."
+    }
+  ]
 }
