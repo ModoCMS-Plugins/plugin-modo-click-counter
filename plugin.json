@@ -1,0 +1,19 @@
+{
+  "id": "modo-click-counter",
+  "name": "Modo Click Counter",
+  "version": "1.0.0",
+  "author": "multicolor-rgb",
+  "author_url": "https://ko-fi.com/multicolorplugins",
+  "plugin_url": "https://github.com/ModoCMS-Plugins/plugin-modo-click-counter",
+  "donate_url": "https://ko-fi.com/multicolorplugins",
+  "entry": "modo-click-counter.php",
+  "license": "MIT",
+  "description": "Śledzenie kliknięć w linki, przyciski i elementy z data-modo-click — lokalne statystyki, limity i eksport CSV.",
+  "description_en": "Track clicks on links, buttons and elements with data-modo-click — local statistics, limits and CSV export.",
+  "languages": ["pl", "en"],
+  "tags": ["analytics", "clicks", "tracking", "statistics", "csv"],
+  "requires": {
+    "php": ">=8.0",
+    "modo": ">=3.0"
+  }
+}

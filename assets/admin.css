@@ -1,0 +1,228 @@
+.mcl-admin .mcl-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin: 0 0 18px;
+    border-bottom: 1px solid var(--border-subtle, #e2e8f0);
+}
+
+.mcl-admin .mcl-tab {
+    display: inline-flex;
+    align-items: center;
+    padding: 9px 14px;
+    border: 1px solid transparent;
+    border-bottom: none;
+    border-radius: 8px 8px 0 0;
+    color: var(--text-muted, #64748b);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.mcl-admin .mcl-tab:hover {
+    color: var(--text-main, #0f172a);
+    background: var(--table-row-hover, #f8fafc);
+}
+
+.mcl-admin .mcl-tab.is-active {
+    color: var(--primary, #2563eb);
+    background: var(--bg-surface, #ffffff);
+    border-color: var(--border-subtle, #e2e8f0);
+    margin-bottom: -1px;
+}
+
+.mcl-admin .mcl-notice {
+    padding: 11px 14px;
+    margin: 0 0 16px;
+    border-radius: 8px;
+    border-left: 4px solid var(--primary, #2563eb);
+    background: var(--primary-subtle, #eef2ff);
+    color: var(--text-main, #0f172a);
+    font-size: 13px;
+}
+
+.mcl-admin .mcl-notice--success {
+    border-left-color: var(--success, #16a34a);
+    background: var(--success-subtle, #ecfdf5);
+}
+
+.mcl-admin .mcl-notice--error {
+    border-left-color: var(--danger, #dc2626);
+    background: var(--danger-subtle, #fef2f2);
+}
+
+.mcl-admin .mcl-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.mcl-admin .mcl-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    padding: 18px;
+}
+
+.mcl-admin .mcl-stat__value {
+    font-size: 27px;
+    font-weight: 800;
+    line-height: 1;
+    color: var(--text-main, #0f172a);
+}
+
+.mcl-admin .mcl-stat__label {
+    color: var(--text-muted, #64748b);
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+}
+
+.mcl-admin .mcl-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin: 0 0 14px;
+}
+
+.mcl-admin .mcl-toolbar h2 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.mcl-admin .mcl-row-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.mcl-admin .mcl-table-card,
+.mcl-admin .mcl-form,
+.mcl-admin .mcl-help {
+    padding: 18px 20px;
+}
+
+.mcl-admin .mcl-table-wrap {
+    overflow-x: auto;
+}
+
+.mcl-admin .mcl-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.mcl-admin .mcl-table th,
+.mcl-admin .mcl-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border-subtle, #e2e8f0);
+    text-align: left;
+    vertical-align: middle;
+}
+
+.mcl-admin .mcl-table th {
+    color: var(--text-muted, #64748b);
+    background: var(--table-header-bg, #f8fafc);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+}
+
+.mcl-admin .mcl-table tbody tr:hover {
+    background: var(--table-row-hover, #f8fafc);
+}
+
+.mcl-admin .mcl-table code {
+    font-size: 11px;
+    color: var(--text-muted, #64748b);
+}
+
+.mcl-admin .mcl-actions {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.mcl-admin .mcl-inline {
+    display: inline;
+    margin: 0;
+}
+
+.mcl-admin .mcl-btn-xs {
+    padding: 4px 9px !important;
+    font-size: 11px !important;
+    line-height: 1.4 !important;
+}
+
+.mcl-admin .mcl-muted {
+    color: var(--text-muted, #64748b);
+    font-size: 12px;
+}
+
+.mcl-admin .mcl-form {
+    max-width: 760px;
+}
+
+.mcl-admin .mcl-form h2 {
+    margin: 0 0 14px;
+    font-size: 15px;
+}
+
+.mcl-admin .mcl-form-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.mcl-admin .mcl-check {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.mcl-admin .mcl-check input {
+    margin-top: 3px;
+}
+
+.mcl-admin .mcl-empty {
+    padding: 26px;
+    text-align: center;
+    color: var(--text-muted, #64748b);
+    border-style: dashed;
+}
+
+.mcl-admin .mcl-help h2 {
+    font-size: 15px;
+    margin: 18px 0 8px;
+}
+
+.mcl-admin .mcl-help h2:first-child {
+    margin-top: 0;
+}
+
+.mcl-admin .mcl-help pre {
+    padding: 12px;
+    border-radius: 8px;
+    background: var(--bg-main, #f8fafc);
+    border: 1px solid var(--border-subtle, #e2e8f0);
+    overflow-x: auto;
+    font-size: 12px;
+}
+
+[data-theme="dark"] .mcl-admin .mcl-notice {
+    color: #e2e8f0;
+}
+
+@media (max-width: 720px) {
+    .mcl-admin .mcl-actions {
+        text-align: left;
+    }
+}
